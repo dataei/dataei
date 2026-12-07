@@ -1,4 +1,4 @@
-3rd year Robotics Engineering student at UC Santa Cruz with a focus on AI and autonomous technologies. 
+4th year Robotics Engineering student at UC Santa Cruz with a focus on AI and autonomous technologies. 
 I’ve worked on software-defined radios and RF jamming at the Naval Air Warfare Center, contributed to AV 
 research involving LLMs and sensor robustness, and was an AI/ML Fellow at Cornell Tech. I’ve led
 multidisciplinary teams, published research, and enjoy building intelligent systems that bridge software 
